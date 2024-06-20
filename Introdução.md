@@ -4,5 +4,5 @@
 | Professor:  | [Paulo Henrique Barbosa](https://github.com/agenteph)  |
 | Turma:  | BCC 2021 |
 | Período:  | 7° |
-| Alunos:  |[Lailla Galeno](https://github.com/laillagaleno) | & |Matheus Tavares|
-| Matrícula:  | 20211BCC0041 | & | 20201BCC0024 |
+| Alunos:  |[Lailla Galeno](https://github.com/laillagaleno) & Matheus Tavares|
+| Matrícula:  | 20211BCC0041 & 20201BCC0024| 
